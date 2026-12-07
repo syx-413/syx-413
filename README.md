@@ -1,7 +1,7 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&pause=1000&color=66CCFF&width=435&lines=Hi%2C+this+is+413!+%F0%9F%98%8A%F0%9F%98%8A%F0%9F%98%8A%F0%9F%98%8A%F0%9F%98%8A%F0%9F%98%8A+)](https://git.io/typing-svg)
 
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=syx-413&layout=compact)
+
 
 <!-- 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=syx-413&layout=compact)](https://github.com/syx-413/github-readme-stats)
@@ -15,6 +15,6 @@ syx-413/syx-413 is a ✨ special ✨ repository because its `README.md` (this fi
 You can click the Preview link to take a look at your changes.
 --->
 ## Web 
-[blog](https://s413.blog/)
+[blog](https://syx-413.github.io/))
 
 
