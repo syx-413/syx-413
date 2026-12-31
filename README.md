@@ -15,6 +15,6 @@ syx-413/syx-413 is a ✨ special ✨ repository because its `README.md` (this fi
 You can click the Preview link to take a look at your changes.
 --->
 ## Web 
-[blog](https://syx-413.github.io/))
+[blog](https://s413.date))
 
 
